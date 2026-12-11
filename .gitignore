@@ -1,1 +1,4 @@
 /side_project_instruction
+.venv
+__pycache__
+data/*.duckdb*
