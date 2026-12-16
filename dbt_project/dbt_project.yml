@@ -1,0 +1,15 @@
+name: "macro_fiscal_fx"
+version: "1.0.0"
+profile: "macro_fiscal_fx"
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  macro_fiscal_fx:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+
+      

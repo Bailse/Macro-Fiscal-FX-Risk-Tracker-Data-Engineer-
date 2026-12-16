@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: bronze
+    tables:
+      - name: treasury_debt
+        meta:
+          external_location: "read_parquet('../data/bronze/treasury_debt/dt=*/data.parquet', hive_partitioning=true)"
+
+      - name: treasury_interest
+        meta:
+
+          external_location: "read_parquet('../data/bronze/treasury_interest/dt=*/data.parquet', hive_partitioning=true)"
+    
+      - name: fx_rates
+        meta:
+
+          external_location: "read_parquet('../data/bronze/fx_rates/dt=*/data.parquet', hive_partitioning=true)"
+                   
