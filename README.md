@@ -4,6 +4,16 @@ An end-to-end Data Engineering pipeline tracking the relationship between **U.S.
 
 ---
 
+## Learning Approach & AI-Assisted Workflow
+
+This project was built as a hands-on **Data Engineering learning project** using an **AI-assisted pair-programming workflow**:
+
+- **Core DE Fundamentals (Hands-On):** Focused on learning and implementing the end-to-end data pipeline myself—API pagination & retries (`httpx`), ingest-time schema validation (`Pydantic`), Medallion SQL modeling in `dbt-duckdb` (Date Spine + Forward-fill), idempotency (`delete+insert` + date-partitioned Parquet), automated testing (`pytest` + `dbt test`), pipeline observability (`ops.pipeline_runs`), and GitHub Actions CI.
+- **AI as a Mentor, Not Autopilot:** Used AI in a strict mentor/pair-programming mode for core engineering tasks (discussing architecture, trade-offs, and syntax patterns before writing and debugging the code myself).
+- **Scoped Delegation:** Delegated secondary presentation boilerplate (such as the Streamlit dashboard layout) to AI so I could concentrate my time on data modeling, data quality, and pipeline reliability.
+
+---
+
 ## Architecture (Medallion)
 
 ```mermaid
