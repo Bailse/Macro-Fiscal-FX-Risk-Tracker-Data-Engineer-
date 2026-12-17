@@ -1,7 +1,8 @@
 /side_project_instruction
 .venv
 __pycache__
-data/*.duckdb*
+data/*.duckdb.wal
+data/*.duckdb.tmp
 dbt_project/target/
 dbt_project/logs/
 dbt_project/dbt_packages/
