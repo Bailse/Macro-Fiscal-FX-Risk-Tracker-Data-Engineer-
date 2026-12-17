@@ -1,7 +1,7 @@
 # Macro-Fiscal & FX Risk Tracker
 
 An end-to-end Data Engineering pipeline tracking the relationship between **U.S. Treasury public debt / average bond interest rates** and **USD foreign exchange (FX) 30-day rolling volatility**, built with a minimal, zero-cost stack (`Python`, `Pydantic`, `DuckDB`, `Parquet`, `dbt-duckdb`, `GitHub Actions`, and `Streamlit`).
-
+https://macro-fiscal-fx-risk-tracker.streamlit.app
 ---
 
 ## Learning Approach & AI-Assisted Workflow
