@@ -21,13 +21,6 @@ jobs:
       - name: Extract Bronze data
         run: uv run python -m src.extract.main
 
-      - name: Commit Bronze Parquet if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/bronze/
-          git diff --cached --quiet || (git commit -m "chore: update bronze data" && git push)
-
       - name: Run dbt build
         working-directory: dbt_project
         run: uv run dbt build --profiles-dir .
