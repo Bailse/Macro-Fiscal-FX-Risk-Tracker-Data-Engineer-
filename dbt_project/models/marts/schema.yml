@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: fct_daily_debt    
+    columns:
+      - name: record_date
+        data_tests:                       
+          - unique
+          - not_null              
+      - name: tot_pub_debt_out_amt
+        data_tests:
+          - not_null
+
+  - name: fct_fx_rates    
+    columns:
+      - name: record_date
+        data_tests:                       
+          - not_null              
+      - name: base
+        data_tests:
+          - not_null
+      - name: quote
+        data_tests:
+          - not_null
+      - name: rate
+        data_tests:
+          - not_null
+      - name: is_forward_filled
+        data_tests:
+          - not_null
+
+  - name: mart_macro_fx_volatility    
+    columns:
+      - name: record_date
+        data_tests:                       
+          - not_null              
+      - name: base
+        data_tests:
+          - not_null
+      - name: quote
+        data_tests:
+          - not_null
+      - name: rate
+        data_tests:
+          - not_null
